@@ -1,0 +1,310 @@
+# ndb|nombre|otros nombres (separados por ;)|medidas (nombre=gramos;...)|densidad en g/ml para bebidas
+9037|Palta|aguacate||
+9040|Plátano (banana)|banana;guineo|unidad mediana=118|
+9050|Arándanos|blueberries||
+9070|Cerezas|cereza||
+9132|Uvas|uva|uva=5|
+9148|Kiwi||unidad mediana=76|
+9150|Limón|||
+9176|Mango||unidad=207|
+9181|Melón|||
+9206|Jugo de naranja natural|zumo;exprimido||1.05
+9200|Naranja||unidad=131|
+9226|Papaya|mamón||
+9236|Durazno|melocotón|unidad=98|
+9252|Pera||unidad=166|
+9266|Piña (ananá)|ananas||
+9279|Ciruela||unidad=66|
+9316|Fresas (frutillas)|frutilla;fresa|unidad mediana=12;unidad grande=18|
+9218|Mandarina||unidad=84|
+9326|Sandía|||
+9003|Manzana con cáscara||unidad=138|
+20045|Arroz blanco cocido|arroz hervido;arroz graneado||
+13348|Carne de res en lata (corned beef)|vacuna;corned beef||
+171287|Huevo de gallina crudo|huevos|unidad grande=50|
+1129|Huevo duro|huevo sancochado;huevo cocido|unidad grande=50|
+1128|Huevo frito|huevos fritos|unidad grande=46|
+1132|Huevos revueltos|huevo revuelto|unidad grande=61|
+1131|Huevo poché|huevo escalfado|unidad grande=50|
+1124|Clara de huevo cruda|claras|clara de huevo grande=33|
+1077|Leche entera|leche de vaca||1.03
+1079|Leche parcialmente descremada (2 % de grasa)|semidescremada||1.03
+1085|Leche descremada|desnatada||1.04
+1102|Leche chocolatada entera|leche con chocolate||1.06
+1090|Leche en polvo entera|||
+1116|Yogur natural de leche entera|yogurt||
+1117|Yogur natural bajo en grasa|yogurt||
+1256|Yogur griego natural descremado|yogurt griego||
+1009|Queso cheddar|||
+1026|Queso mozzarella|muzzarella||
+1032|Queso parmesano rallado|||
+1035|Queso provolone|provoleta||
+1040|Queso suizo|gruyere;emmental||
+1022|Queso gouda|||
+1018|Queso edam|queso de barra||
+1017|Queso crema|queso untable;philadelphia||
+1036|Ricota de leche entera|ricotta;requesón||
+1228|Queso fresco|queso blanco||
+1019|Queso feta|||
+1004|Queso azul|roquefort||
+1225|Dulce de leche|manjar blanco;manjarblanco||
+1001|Mantequilla con sal|manteca||
+1145|Mantequilla sin sal|manteca||
+1053|Crema de leche|nata;crema para batir||
+1095|Leche condensada azucarada|||
+1096|Leche evaporada|||
+4053|Aceite de oliva||cucharada=13.5|
+4506|Aceite de girasol|||
+4518|Aceite de maíz|||
+4582|Aceite de canola||cucharada=14|
+4044|Aceite de soya|soja||
+4025|Mayonesa|||
+5062|Pechuga de pollo sin piel, cruda|||
+5064|Pechuga de pollo sin piel, al horno|pechuga a la plancha;pollo||
+5009|Pollo con piel, al horno|pollo asado;pollo a la brasa||
+5013|Pollo sin piel, al horno|carne de pollo||
+5006|Pollo con piel, crudo|||
+5091|Muslo de pollo con piel, crudo|encuentro||
+5093|Muslo de pollo con piel, al horno|encuentro||
+5098|Muslo de pollo sin piel, al horno|encuentro||
+5103|Alitas de pollo con piel, al horno|alas||
+5008|Pollo frito con piel, rebozado en harina|||
+5028|Hígado de pollo cocido|||
+5220|Pechuga de pavo al horno|pavo||
+10061|Lomo de cerdo (solomillo) al horno|chancho;bondiola;solomillo||
+10093|Costillas de cerdo cocidas|costillitas;ribs;pechito;chancho||
+10042|Chuleta de cerdo cocida|chancho;bife de cerdo||
+10862|Tocino cocido|panceta;bacon||
+7029|Jamón cocido en tajadas|jamón de pierna||
+7050|Mortadela|||
+7072|Salami|salame||
+7019|Chorizo de cerdo y res|||
+7022|Salchicha de res|salchicha tipo viena;pancho;hot dog||
+7005|Morcilla|sangrecita;moronga||
+13970|Vacío (flank steak) crudo|falda;bife de vacío;res||
+23572|Carne molida 80 % magra, cruda|carne picada;res||
+23573|Hamburguesa de carne 80 % magra, cocida|medallón de carne;carne picada;res||
+23562|Carne molida 90 % magra, cruda|carne picada;res||
+23563|Hamburguesa de carne 90 % magra, cocida|medallón de carne;carne picada;res||
+13148|Asado de tira cocido|costilla de res;short ribs||
+13147|Asado de tira crudo|costilla de res;short ribs||
+13325|Hígado de res crudo|||
+13327|Hígado de res a la sartén|||
+13323|Riñón de res crudo|riñones||
+13321|Corazón de res crudo|anticucho||
+13341|Mondongo crudo|panza;callos||
+13339|Lengua de res crudo|||
+15236|Salmón crudo|||
+15237|Salmón cocido|||
+15121|Atún en agua, escurrido|atún al natural;lata||
+15119|Atún en aceite, escurrido|lata||
+15088|Sardinas en aceite, escurridas|lata||
+15261|Tilapia cruda|||
+15262|Tilapia cocida|||
+15015|Bacalao crudo|||
+15016|Bacalao cocido|||
+15240|Trucha cruda|||
+15241|Trucha cocida|||
+15002|Anchoas en aceite|anchoveta||
+15149|Camarones crudos|langostinos;gambas||
+15151|Camarones cocidos|langostinos;gambas||
+15175|Calamar crudo|pota||
+15176|Calamares fritos|rabas;chicharrón de calamar||
+15166|Pulpo crudo|||
+15167|Pulpo cocido|||
+15164|Mejillones crudos|choros;choritos||
+9021|Albaricoque|damasco||
+9089|Higo fresco|higos||
+9298|Pasas de uva|||
+9087|Dátiles secos|dátil|unidad=8.4|
+9291|Ciruelas pasas|||
+9032|Orejones de albaricoque|damasco seco||
+9231|Maracuyá|granadilla;fruta de la pasión||
+9139|Guayaba|||
+9060|Chirimoya|||
+9287|Tuna (fruta)|higo chumbo;nopal||
+9277|Plátano para freír crudo|plátano verde;plátano macho||
+9278|Plátano para freír cocido|plátano verde;plátano macho||
+9286|Granada|||
+9302|Frambuesas|frambuesa||
+9042|Moras|mora||
+9116|Toronja|pomelo||
+9152|Jugo de limón|||
+9016|Jugo de manzana|||1.05
+9193|Aceitunas negras|aceituna;olivas||
+9195|Aceitunas verdes|aceituna;olivas||
+9191|Nectarina|pelón||
+9445|Caqui (persimmon)|||
+11529|Tomate|jitomate||
+11282|Cebolla cruda|||
+11283|Cebolla cocida|||
+11291|Cebolla china|cebolla de verdeo;cebollín||
+11215|Ajo crudo|||
+11352|Papa cruda|patata||
+11367|Papa hervida sin cáscara|patata;papa sancochada||
+11674|Papa al horno con cáscara|patata||
+11657|Puré de papas con leche|patata||
+21138|Papas fritas de restaurante|patatas fritas||
+11507|Camote crudo|batata;boniato||
+11508|Camote al horno|batata;boniato||
+11510|Camote hervido|batata;boniato||
+11134|Yuca cruda|mandioca;casava||
+11124|Zanahoria cruda|||
+11125|Zanahoria hervida|||
+11252|Lechuga iceberg|lechuga repollada||
+11251|Lechuga romana|lechuga costina||
+11250|Lechuga mantecosa|lechuga seda||
+11457|Espinaca cruda|||
+11458|Espinaca hervida|||
+11147|Acelga cruda|||
+11148|Acelga hervida|||
+11090|Brócoli crudo|||
+11091|Brócoli hervido|||
+11135|Coliflor cruda|||
+11136|Coliflor hervida|||
+11109|Repollo crudo|col||
+11112|Repollo morado crudo|col morada||
+11205|Pepino con cáscara|||
+11333|Pimiento verde|morrón;ají morrón||
+11821|Pimiento rojo|morrón;ají morrón||
+11477|Zucchini crudo|zapallito;calabacín||
+11478|Zucchini hervido|zapallito;calabacín||
+11422|Zapallo crudo|calabaza||
+11423|Zapallo hervido|calabaza||
+11485|Calabaza butternut cruda|anco;zapallo anco;zapallo loche||
+11486|Calabaza butternut al horno|anco;zapallo anco;zapallo loche||
+11209|Berenjena cruda|||
+11210|Berenjena hervida|||
+11080|Remolacha cruda|beterraga||
+11081|Remolacha hervida|beterraga||
+11143|Apio crudo|||
+11052|Judías verdes crudas|chauchas;vainitas||
+11053|Judías verdes hervidas|chauchas;vainitas||
+11304|Arvejas crudas|guisantes;alverjas||
+11305|Arvejas hervidas|guisantes;alverjas||
+11167|Choclo amarillo crudo|maíz;elote||
+11168|Choclo amarillo hervido|maíz;elote||
+11260|Champiñones crudos|hongos;setas||
+11011|Espárragos crudos|||
+11012|Espárragos hervidos|||
+11429|Rabanito|rábano||
+11959|Rúcula|arúgula||
+11008|Alcachofa hervida|alcaucil||
+11246|Poro crudo|puerro||
+11935|Ketchup|salsa de tomate dulce||
+11549|Salsa de tomate en lata|||
+11546|Extracto de tomate|pasta de tomate;concentrado||
+11439|Chucrut|||
+16069|Lentejas crudas|||
+16070|Lentejas cocidas|||
+16056|Garbanzos crudos|||
+16057|Garbanzos cocidos|||
+16015|Frijoles negros cocidos|porotos;judías||
+16033|Frijoles rojos cocidos|porotos;judías;canario||
+16043|Frijoles pintos cocidos|porotos;judías||
+16050|Frijoles blancos cocidos|porotos;alubias;pallar||
+16072|Pallares cocidos|habas de lima;porotos pallares||
+16086|Arvejas partidas cocidas|alverjitas||
+16053|Habas cocidas|||
+16109|Soya cocida|soja||
+16426|Tofu firme|||
+16158|Hummus|||
+16120|Bebida de soya|leche de soja||1.03
+16087|Maní crudo|cacahuate||
+16090|Maní tostado con sal|cacahuate||
+16098|Mantequilla de maní|manteca de maní;crema de cacahuate||
+12061|Almendras|||
+12155|Nueces|nuez||
+12087|Castañas de cajú crudas|marañón;anacardo;cashew||
+12151|Pistachos|||
+12120|Avellanas|||
+12078|Castañas de Brasil|nuez de brasil;castaña amazónica||
+12142|Pecanas|nuez pecán||
+12006|Semillas de chía|||
+12220|Semillas de lino|linaza||
+12036|Semillas de girasol|pipas||
+12014|Semillas de zapallo|pepitas||
+12023|Semillas de sésamo|ajonjolí||
+12104|Coco fresco|||
+20044|Arroz blanco crudo|||
+20036|Arroz integral crudo|||
+20037|Arroz integral cocido|||
+20120|Fideos secos|pasta;tallarines;espagueti||
+20121|Fideos cocidos|pasta;tallarines;espagueti||
+20125|Fideos integrales cocidos|pasta integral||
+20110|Fideos al huevo cocidos|pasta||
+20081|Harina de trigo|harina común||
+20080|Harina de trigo integral|||
+20020|Harina de maíz integral|polenta;maicena gruesa||
+20027|Almidón de maíz|maicena;fécula||
+20035|Quinua cruda|quinoa||
+20137|Quinua cocida|quinoa||
+20001|Kiwicha cruda|amaranto||
+20002|Kiwicha cocida|amaranto||
+20038|Avena cruda|hojuelas de avena||
+8121|Avena cocida en agua|porridge||
+20028|Cuscús crudo|couscous||
+20029|Cuscús cocido|couscous||
+20013|Trigo burgol cocido|bulgur||
+20006|Cebada perlada cocida|||
+8020|Hojuelas de maíz|corn flakes;copos de maíz||
+8037|Granola casera|||
+18029|Pan francés|baguette;pan blanco||
+18069|Pan de molde blanco|pan lactal||
+18075|Pan de molde integral|pan lactal integral|rebanada=32|
+18060|Pan de centeno|||
+18035|Pan multicereal|||
+18041|Pan pita|pan árabe|unidad grande=60|
+18350|Pan de hamburguesa|pan de pancho||
+18239|Croissant de mantequilla|medialuna;cachito||
+18363|Tortilla de maíz|||
+18364|Tortilla de trigo|rapidita||
+18228|Galletas de agua (saladas)|galletitas;soda||
+18079|Pan rallado|||
+18255|Dona glaseada|donut||
+18133|Bizcochuelo|bizcocho;queque||
+18151|Brownie|||
+18159|Galletas con chispas de chocolate|galletitas;cookies|unidad=12.9|
+18166|Galletas rellenas de chocolate|galletitas;oreo|unidad=12|
+18192|Galletas de mantequilla|galletitas;shortbread||
+18147|Tarta de queso|cheesecake||
+18302|Tarta de manzana|pie de manzana||
+18290|Panqueques|pancakes;hot cakes||
+18367|Waffles|||
+18274|Muffin de arándanos|magdalena||
+19335|Azúcar|||
+19334|Azúcar rubia|azúcar morena||
+19296|Miel de abeja|||
+19297|Mermelada|jalea||
+19120|Chocolate con leche|||
+19902|Chocolate amargo (45 a 59 % de cacao)|chocolate negro||
+19904|Chocolate amargo (70 a 85 % de cacao)|chocolate negro||
+19165|Cacao en polvo sin azúcar|||
+19095|Helado de vainilla|||
+19270|Helado de chocolate|||
+19173|Gelatina preparada|||
+19411|Papas fritas de bolsa|chips||
+19034|Canchita sin aceite|pochoclo;palomitas;popcorn||
+19035|Canchita con aceite|pochoclo;palomitas;popcorn||
+19056|Nachos|tortilla chips||
+19051|Galletas de arroz|tortitas de arroz|unidad=9|
+21299|Pizza de queso (muzzarella)|||
+21110|Hamburguesa de comida rápida|||
+21096|Hamburguesa con queso de comida rápida|cheeseburger||
+21118|Hot dog con pan|pancho||
+21229|Nuggets de pollo|||
+2046|Mostaza|||
+2053|Vinagre|||
+16123|Salsa de soya|sillao;salsa de soja||
+14209|Café sin azúcar|||1.0
+14355|Té sin azúcar|||1.0
+14400|Gaseosa cola|coca cola;refresco||1.04
+14145|Gaseosa lima limón|sprite;refresco||1.04
+14416|Gaseosa cola sin azúcar|coca cola light;zero;dieta||1.0
+14003|Cerveza|||1.0
+14006|Cerveza light|||1.0
+14096|Vino tinto|||1.0
+14106|Vino blanco|||1.0
+14037|Destilados de 40 grados|vodka;whisky;ron;gin;pisco||0.95
+14429|Agua|||1.0
+14460|Bebida deportiva|gatorade;isotónica||1.03
