@@ -1,6 +1,6 @@
 // Deja la app guardada en el celular para que abra sin señal.
 // Al cambiar cualquier archivo, sube VERSION: el celular baja lo nuevo y borra lo anterior.
-const VERSION = 'calorias-3';
+const VERSION = 'calorias-4';
 const ARCHIVOS = [
   './', 'index.html', 'estilos.css', 'manifest.webmanifest', 'datos/alimentos.json',
   'iconos/icono.svg', 'iconos/icono-180.png', 'iconos/icono-192.png', 'iconos/icono-512.png',
