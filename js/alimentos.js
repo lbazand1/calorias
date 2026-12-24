@@ -1,5 +1,6 @@
 // Biblioteca de alimentos: valores oficiales de datos/alimentos.json más los que carga la persona.
-import { normalizar } from './formato.js';
+import { normalizar, num1 } from './formato.js';
+import { ordenar, preparar } from './busqueda.js';
 import { alimentosPropios } from './datos/repositorio.js';
 
 const VASOS = [{ nombre: 'vaso', peso: 200 }, { nombre: 'taza', peso: 240 }];
@@ -12,8 +13,9 @@ export async function cargarBiblioteca() {
   const d = await r.json();
   fuente = { ...d.fuente, cantidad: d.alimentos.length };
   oficiales = d.alimentos.map((a) => preparar({
-    id: 'usda:' + a.fdc,
-    codigo: a.fdc,
+    id: a.airfryer ? 'airfryer:' + a.ndb : a.fdc ? 'usda:' + a.fdc : 'usda-ndb:' + a.ndb,
+    codigo: a.fdc || null,
+    airfryer: a.airfryer,
     nombre: a.nombre,
     original: a.original,
     otros: a.otros || [],
@@ -23,13 +25,11 @@ export async function cargarBiblioteca() {
     kcalBase: a.densidad ? a.kcal * a.densidad : a.kcal,
     kcal100g: a.kcal,
     convertido: !!a.densidad,
+    // Aproximado: el valor es de otra cocción, o sale de una porción de pocas calorías, donde el redondeo pesa.
+    estimado: !!a.nota || !!(a.porcion && a.porcion[1] > 0 && a.porcion[1] < 50),
+    aclaracion: a.nota || (a.porcion && a.porcion[1] > 0 && a.porcion[1] < 50 ? 'Calculado desde una porción de ' + num1(a.porcion[0]) + ' g' : undefined),
     medidas: a.densidad ? VASOS : (a.medidas || []).map(([nombre, peso]) => ({ nombre, peso })),
   }));
-}
-
-function preparar(a) {
-  const nombre = normalizar(a.nombre);
-  return { ...a, _nombre: nombre, _palabras: (nombre + ' ' + (a.otros || []).map(normalizar).join(' ')).split(' ') };
 }
 
 export async function todos() {
@@ -37,26 +37,15 @@ export async function todos() {
   return [...propios, ...oficiales];
 }
 
-/** Cada palabra buscada tiene que empezar alguna palabra del alimento. Primero, las coincidencias más directas. */
 export async function buscar(texto, soloPropios = false) {
-  const q = normalizar(texto);
   let lista = await todos();
   if (soloPropios) lista = lista.filter((a) => a.fuente === 'propio');
-  if (!q) return soloPropios ? lista : [];
-  const partes = q.split(' ');
-  const puntaje = (a) => {
-    // "huevos" también encuentra "huevo", y "papas" encuentra "papa".
-    const calza = (p) => a._palabras.some((w) => w.startsWith(p) || (p.length > 3 && w.length > 2 && (w === p.replace(/s$/, '') || w === p.replace(/es$/, ''))));
-    if (!partes.every(calza)) return -1;
-    let n = a.fuente === 'propio' ? 50 : 0;
-    if (a._nombre === q) n += 100;
-    if (a._nombre.startsWith(q)) n += 40;
-    if (a._palabras[0] === partes[0] || a._palabras[0] === partes[0].replace(/e?s$/, '')) n += 30;
-    if (a._palabras.includes(partes[0])) n += 15;
-    return n - a._nombre.length / 20;
-  };
-  return lista.map((a) => [puntaje(a), a]).filter(([n]) => n >= -20 && n !== -1).sort((x, y) => y[0] - x[0]).slice(0, 40).map(([, a]) => a);
+  if (!normalizar(texto)) return soloPropios ? lista : [];
+  return ordenar(lista, texto);
 }
 
 export const nombreFuente = (f) => ({ usda: 'USDA', propio: 'Cargado por ti', manual: 'Cargado por ti' })[f] || f;
-export const enlaceUsda = (codigo) => 'https://fdc.nal.usda.gov/food-details/' + codigo + '/nutrients';
+// Sin ficha propia conocida, el enlace va a la tabla de calorías de USDA de donde sale el valor.
+export const enlaceUsda = (codigo) => (codigo
+  ? 'https://fdc.nal.usda.gov/food-details/' + codigo + '/nutrients'
+  : 'https://www.nal.usda.gov/sites/default/files/page-files/Total%20Kcal.pdf');

@@ -21,7 +21,7 @@
 9003|Manzana con cáscara||unidad=138|
 20045|Arroz blanco cocido|arroz hervido;arroz graneado||
 13348|Carne de res en lata (corned beef)|vacuna;corned beef||
-171287|Huevo de gallina crudo|huevos|unidad grande=50|
+1123|Huevo de gallina crudo|huevos|unidad grande=50|
 1129|Huevo duro|huevo sancochado;huevo cocido|unidad grande=50|
 1128|Huevo frito|huevos fritos|unidad grande=46|
 1132|Huevos revueltos|huevo revuelto|unidad grande=61|
@@ -39,9 +39,9 @@
 1026|Queso mozzarella|muzzarella||
 1032|Queso parmesano rallado|||
 1035|Queso provolone|provoleta||
-1040|Queso suizo|gruyere;emmental||
+1040|Queso suizo|emmental||
 1022|Queso gouda|||
-1018|Queso edam|queso de barra||
+1018|Queso edam|||
 1017|Queso crema|queso untable;philadelphia||
 1036|Ricota de leche entera|ricotta;requesón||
 1228|Queso fresco|queso blanco||
@@ -59,8 +59,8 @@
 4582|Aceite de canola||cucharada=14|
 4044|Aceite de soya|soja||
 4025|Mayonesa|||
-5062|Pechuga de pollo sin piel, cruda|||
-5064|Pechuga de pollo sin piel, al horno|pechuga a la plancha;pollo||
+5062|Pechuga de pollo sin piel, cruda|suprema||
+5064|Pechuga de pollo sin piel, al horno|pechuga a la plancha;pollo;suprema||
 5009|Pollo con piel, al horno|pollo asado;pollo a la brasa||
 5013|Pollo sin piel, al horno|carne de pollo||
 5006|Pollo con piel, crudo|||
@@ -71,17 +71,17 @@
 5008|Pollo frito con piel, rebozado en harina|||
 5028|Hígado de pollo cocido|||
 5220|Pechuga de pavo al horno|pavo||
-10061|Lomo de cerdo (solomillo) al horno|chancho;bondiola;solomillo||
+10061|Solomillo de cerdo al horno|chancho;lomito de cerdo||
 10093|Costillas de cerdo cocidas|costillitas;ribs;pechito;chancho||
 10042|Chuleta de cerdo cocida|chancho;bife de cerdo||
 10862|Tocino cocido|panceta;bacon||
 7029|Jamón cocido en tajadas|jamón de pierna||
 7050|Mortadela|||
 7072|Salami|salame||
-7019|Chorizo de cerdo y res|||
+7019|Chorizo seco de cerdo y res|chorizo español||
 7022|Salchicha de res|salchicha tipo viena;pancho;hot dog||
-7005|Morcilla|sangrecita;moronga||
-13970|Vacío (flank steak) crudo|falda;bife de vacío;res||
+7005|Morcilla|moronga||
+13970|Bife de vacío magro, crudo|flank steak;res;carne vacuna||
 23572|Carne molida 80 % magra, cruda|carne picada;res||
 23573|Hamburguesa de carne 80 % magra, cocida|medallón de carne;carne picada;res||
 23562|Carne molida 90 % magra, cruda|carne picada;res||
@@ -91,7 +91,7 @@
 13325|Hígado de res crudo|||
 13327|Hígado de res a la sartén|||
 13323|Riñón de res crudo|riñones||
-13321|Corazón de res crudo|anticucho||
+13321|Corazón de res crudo|||
 13341|Mondongo crudo|panza;callos||
 13339|Lengua de res crudo|||
 15236|Salmón crudo|||
@@ -105,7 +105,7 @@
 15016|Bacalao cocido|||
 15240|Trucha cruda|||
 15241|Trucha cocida|||
-15002|Anchoas en aceite|anchoveta||
+15002|Anchoas en aceite|||
 15149|Camarones crudos|langostinos;gambas||
 15151|Camarones cocidos|langostinos;gambas||
 15175|Calamar crudo|pota||
@@ -119,7 +119,7 @@
 9087|Dátiles secos|dátil|unidad=8.4|
 9291|Ciruelas pasas|||
 9032|Orejones de albaricoque|damasco seco||
-9231|Maracuyá|granadilla;fruta de la pasión||
+9231|Maracuyá|fruta de la pasión||
 9139|Guayaba|||
 9060|Chirimoya|||
 9287|Tuna (fruta)|higo chumbo;nopal||
@@ -171,8 +171,8 @@
 11478|Zucchini hervido|zapallito;calabacín||
 11422|Zapallo crudo|calabaza||
 11423|Zapallo hervido|calabaza||
-11485|Calabaza butternut cruda|anco;zapallo anco;zapallo loche||
-11486|Calabaza butternut al horno|anco;zapallo anco;zapallo loche||
+11485|Calabaza butternut cruda|anco;zapallo anco||
+11486|Calabaza butternut al horno|anco;zapallo anco||
 11209|Berenjena cruda|||
 11210|Berenjena hervida|||
 11080|Remolacha cruda|beterraga||
@@ -200,9 +200,9 @@
 16056|Garbanzos crudos|||
 16057|Garbanzos cocidos|||
 16015|Frijoles negros cocidos|porotos;judías||
-16033|Frijoles rojos cocidos|porotos;judías;canario||
+16033|Frijoles rojos cocidos|porotos;judías||
 16043|Frijoles pintos cocidos|porotos;judías||
-16050|Frijoles blancos cocidos|porotos;alubias;pallar||
+16050|Frijoles blancos cocidos|porotos;alubias||
 16072|Pallares cocidos|habas de lima;porotos pallares||
 16086|Arvejas partidas cocidas|alverjitas||
 16053|Habas cocidas|||
@@ -235,7 +235,7 @@
 20110|Fideos al huevo cocidos|pasta||
 20081|Harina de trigo|harina común||
 20080|Harina de trigo integral|||
-20020|Harina de maíz integral|polenta;maicena gruesa||
+20020|Harina de maíz integral|polenta||
 20027|Almidón de maíz|maicena;fécula||
 20035|Quinua cruda|quinoa||
 20137|Quinua cocida|quinoa||
@@ -262,8 +262,8 @@
 18228|Galletas de agua (saladas)|galletitas;soda||
 18079|Pan rallado|||
 18255|Dona glaseada|donut||
-18133|Bizcochuelo|bizcocho;queque||
-18151|Brownie|||
+18133|Bizcochuelo|bizcocho;sponge cake||
+18154|Brownie|||
 18159|Galletas con chispas de chocolate|galletitas;cookies|unidad=12.9|
 18166|Galletas rellenas de chocolate|galletitas;oreo|unidad=12|
 18192|Galletas de mantequilla|galletitas;shortbread||
@@ -287,7 +287,7 @@
 19034|Canchita sin aceite|pochoclo;palomitas;popcorn||
 19035|Canchita con aceite|pochoclo;palomitas;popcorn||
 19056|Nachos|tortilla chips||
-19051|Galletas de arroz|tortitas de arroz|unidad=9|
+19413|Galletas de arroz|tortitas de arroz|unidad=9|
 21299|Pizza de queso (muzzarella)|||
 21110|Hamburguesa de comida rápida|||
 21096|Hamburguesa con queso de comida rápida|cheeseburger||
@@ -308,3 +308,70 @@
 14037|Destilados de 40 grados|vodka;whisky;ron;gin;pisco||0.95
 14429|Agua|||1.0
 14460|Bebida deportiva|gatorade;isotónica||1.03
+10083|Bondiola de cerdo al horno|paleta de cerdo;chancho;bondiola asada;carne de cerdo||
+10086|Bondiola de cerdo magra, sin grasa visible, asada|chancho;carne de cerdo||
+7089|Chorizo fresco de cerdo cocido|chorizo parrillero;salchicha italiana||
+10011|Pierna de cerdo magra al horno|pernil;jamón fresco;chancho;carne de cerdo||
+10008|Pierna de cerdo con grasa, cruda|pernil;chancho;carne de cerdo||
+10022|Lomo de cerdo con grasa, asado|carré;chuleta;costeleta;chancho;carne de cerdo||
+10069|Lomo de cerdo magro al horno|carré;chancho;carne de cerdo||
+10927|Jamón horneado con grasa|jamón cocido;jamón al horno||
+7938|Jamón cocido ahumado con miel|jamón||
+13980|Asado de tira sin hueso, solo la parte magra, cocido|costilla de res;short ribs;carne vacuna||
+13923|Lomo de res con grasa, crudo|solomillo;carne vacuna;bife de lomo||
+13918|Lomo de res con grasa, asado|solomillo;carne vacuna;bife de lomo;bistec||
+13896|Nalga de res (top round) asada|bistec;bife;carne vacuna;churrasco||
+13932|Cuadril de res con grasa, asado|bife de cuadril;bistec;churrasco;carne vacuna||
+13455|Cuadril de res magro, asado|bife de cuadril;bistec;churrasco;carne vacuna||
+13855|Bife ancho de res con grasa, al horno|ojo de bife;costilla;carne vacuna;entrecot||
+13985|Colita de cuadril magra al horno|tri tip;carne vacuna||
+17238|Lomo de cordero con grasa, al horno|carne de cordero||
+5039|Carne blanca de pollo sin piel, cruda|pechuga de pollo||
+5078|Pata y muslo de pollo con piel, al horno|pierna de pollo;pollo a la brasa;pollo asado||
+5044|Carne oscura de pollo sin piel, frita|muslo de pollo frito;pata||
+5024|Mollejitas de pollo cocidas|panza de pollo;menudos||
+7926|Salame italiano de cerdo|salami||
+7950|Salchicha tipo viena|pancho;hot dog;frankfurt|unidad=52|
+15019|Bacalao del Pacífico crudo|pescado blanco||
+15124|Atún blanco en aceite, escurrido|lata de atún||
+15220|Atún fresco (bonito) cocido|bonito;pescado||
+15082|Salmón coho cocido|salmón plateado;pescado||
+1130|Omelette de huevo|tortilla de huevo;huevo||
+1078|Leche entera sin estandarizar (3,7 % de grasa)|leche de vaca||1.03
+1122|Yogur con fruta bajo en grasa|yogurt;yogur con frutas|pote=170|
+1012|Queso cottage|||
+1052|Crema de leche liviana|nata||
+4584|Aceite de girasol alto oleico|||
+20093|Fideos frescos crudos|tallarines frescos;pasta fresca||
+20410|Fideos al huevo cocidos sin sal|tallarines cocidos;pasta cocida||
+20106|Fideos con verdura cocidos|fideos tricolor;pasta cocida;tallarines cocidos||
+20134|Fideos de arroz cocidos|pasta de arroz||
+20481|Harina de trigo sin enriquecer|harina común;harina 0000||
+20320|Harina de maíz blanco integral|polenta||
+18967|Pan de molde blanco con trigo integral|pan lactal|rebanada=28|
+18030|Pan francés tostado|baguette;tostada||
+18973|Focaccia|fugazza sin cebolla|porción=57|
+18970|Tortilla de trigo lista para calentar|rapidita;wrap|unidad=49|
+18224|Tostada de pan envasada (rusk)|tostadas;biscottes||
+18229|Galletas saladas tipo aperitivo|galletitas;crackers||
+19903|Chocolate amargo (60 a 69 % de cacao)|chocolate negro||
+19125|Crema de avellanas con chocolate|nutella;crema de cacao||
+19193|Arroz con leche envasado|||
+11356|Papa grande al horno con cáscara|patata|unidad grande=299|
+11875|Camote al horno, con sal|batata;boniato|unidad mediana=114|
+11179|Choclo desgranado hervido|maíz;elote;choclo congelado||
+11061|Judías verdes congeladas hervidas|chauchas;vainitas||
+11093|Brócoli congelado hervido|||
+11144|Apio hervido|||
+11243|Champiñón portobello a la plancha|hongos;setas||
+11531|Tomate en lata al natural|tomate perita||
+11547|Puré de tomate|salsa de tomate||
+11119|Col china cruda|repollo chino||
+16017|Frijoles negros cocidos (variedad turtle)|porotos negros;judías||
+16014|Frijoles negros crudos|porotos negros;judías||
+11032|Pallares verdes hervidos|habas de lima||
+12063|Almendras tostadas sin sal|||
+16390|Maní tostado sin sal|cacahuate||
+12039|Semillas de girasol tostadas sin sal|pipas||
+12516|Semillas de zapallo tostadas con sal|pepitas||
+14121|Agua con gas|soda||1.0

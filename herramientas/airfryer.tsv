@@ -1,0 +1,24 @@
+# Comidas hechas en airfryer. USDA no publica valores propios de airfryer para estos alimentos:
+# se usa el más parecido, se marca como aproximado y la nota dice cuál es.
+# número en usda.tsv o porcion.tsv|nombre|nota|otros nombres|medidas
+24127500|Milanesa de pollo en airfryer|USDA la midió como pechuga rebozada al horno|suprema rebozada;empanizada;apanada|unidad mediana=175;unidad chica=150;unidad grande=195
+17096|Milanesa de carne en airfryer|USDA la midió en ternera rebozada y frita en sartén|res;ternera;empanizada;apanada|
+10083|Bondiola de cerdo en airfryer|USDA la midió al horno, con su grasa|chancho;paleta de cerdo|
+10086|Bondiola de cerdo magra en airfryer|USDA la midió asada, sin la grasa visible|chancho;paleta de cerdo|
+5078|Pata y muslo de pollo con piel en airfryer|USDA lo midió al horno. Pesa sin hueso|pierna;encuentro;cuarto trasero|
+5082|Pata y muslo de pollo sin piel en airfryer|USDA lo midió al horno. Pesa sin hueso|pierna;encuentro;cuarto trasero|
+5060|Suprema de pollo con piel en airfryer|USDA la midió al horno. Pesa sin hueso|pechuga|media pechuga=98
+5064|Suprema de pollo sin piel en airfryer|USDA la midió al horno|pechuga|
+5103|Alitas de pollo con piel en airfryer|USDA las midió al horno. Pesa sin hueso|alas|
+24198736|Nuggets de pollo congelados en airfryer|USDA los midió como nuggets congelados, ya listos|bocaditos de pollo;patitas|unidad=16
+71401015|Papas fritas caseras en airfryer|USDA las midió al horno y con aceite incluido|papa;patata;bastones|taza=60
+71401020|Papas fritas congeladas en airfryer|USDA las midió al horno y con el aceite que ya traen|papa;patata;bastones;precocidas|taza=60
+11356|Papa entera con cáscara en airfryer|USDA la midió al horno|patata|unidad grande=299
+11875|Camote en airfryer|USDA lo midió al horno, con cáscara y sal|batata;boniato|unidad mediana=114
+11486|Calabaza en airfryer|USDA la midió al horno, variedad butternut|anco;zapallo|
+26157130|Merluza rebozada en airfryer|USDA la midió en merlán, un pescado parecido, rebozado al horno|filete de pescado;milanesa de pescado;pescado empanizado|filete=90;filete grande=135
+15241|Trucha en airfryer|USDA la midió cocida en seco|pescado|filete=71
+23563|Hamburguesa de carne 90 % magra en airfryer|USDA la midió asada|medallón de carne;res|
+10022|Chuleta o carré de cerdo con grasa en airfryer|USDA lo midió asado, como lomo con grasa. Pesa sin hueso|costeleta;lomo de cerdo;chancho|
+10069|Lomo de cerdo magro en airfryer|USDA lo midió al horno|carré;chancho|
+13932|Bife de cuadril en airfryer|USDA lo midió asado, con su grasa|bistec;churrasco;carne;res|

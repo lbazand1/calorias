@@ -54,8 +54,8 @@ function pantallaBuscar(borrador, ir) {
   };
   const fila = (titulo, detalle, derecha, alTocar) =>
     h('button.resultado', { type: 'button', onclick: alTocar }, h('span', h('b', titulo), h('small', detalle)), h('span.valor', derecha));
-  const deAlimento = (a) => fila(a.nombre, nombreFuente(a.fuente) + (a.original ? ' · ' + a.original : ''),
-    [num(a.kcalBase) + ' kcal', h('small', porReferencia(a.base))], () => elegirAlimento(a));
+  const deAlimento = (a) => fila(a.nombre, a.airfryer ? a.aclaracion : nombreFuente(a.fuente) + (a.aclaracion || a.original ? ' · ' + (a.aclaracion || a.original) : ''),
+    [(a.estimado || a.convertido ? '≈ ' : '') + num(a.kcalBase) + ' kcal', h('small', porReferencia(a.base))], () => elegirAlimento(a));
   const deFrecuente = (f) => fila(f.nombre, f.items.map((i) => i.nombre).join(', '), num(sumarKcal(f.items)) + ' kcal', () => elegirFrecuente(f));
 
   async function pintar() {
@@ -96,7 +96,7 @@ function pantallaBuscar(borrador, ir) {
 
 function itemDesde(a) {
   const m = a.medidas && a.medidas[0];
-  const item = { alimentoId: a.id, nombre: a.nombre, fuente: a.fuente, codigo: a.codigo, base: a.base, kcalBase: Math.round(a.kcalBase * 10) / 10, convertido: a.convertido, estimado: a.estimado, medidas: a.medidas || [] };
+  const item = { alimentoId: a.id, nombre: a.nombre, fuente: a.fuente, codigo: a.codigo, base: a.base, kcalBase: Math.round(a.kcalBase * 10) / 10, convertido: a.convertido, estimado: a.estimado, aclaracion: a.aclaracion, airfryer: a.airfryer, medidas: a.medidas || [] };
   if (a.base === 'unidad') item.cantidad = 1;
   else if (m) Object.assign(item, { unidades: 1, unidad: m.nombre, pesoUnidad: m.peso, cantidad: m.peso });
   else item.cantidad = 100;
@@ -263,7 +263,8 @@ function filaItem(i, alCambiar, quitar) {
 
   const dato = num1(i.kcalBase) + ' kcal ' + porReferencia(i.base);
   const origen = i.fuente === 'usda'
-    ? [(i.convertido ? '≈ ' : '') + dato + ' · Valor promedio de ', h('a', { href: enlaceUsda(i.codigo), target: '_blank', rel: 'noopener' }, 'USDA'), i.convertido && ', pasado de gramos a ml']
+    ? [(i.convertido || i.estimado ? '≈ ' : '') + dato + ' · Valor promedio de ', h('a', { href: enlaceUsda(i.codigo), target: '_blank', rel: 'noopener' }, 'USDA'), i.convertido && ', pasado de gramos a ml',
+      i.aclaracion && '. ' + i.aclaracion + '.', i.airfryer && ' Usa el peso ya cocido. El aceite que agregues va aparte.']
     : [dato + ' · ' + nombreFuente(i.fuente) + (i.estimado ? ', estimado' : '')];
   return {
     nodo: h('section.item-ficha', h('div.item-titulo', h('b', i.nombre), quitar && h('button.boton-icono', { type: 'button', 'aria-label': 'Quitar ' + i.nombre, onclick: quitar }, icono('cerrar'))),

@@ -75,6 +75,22 @@ async function arrancar() {
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
   document.addEventListener('visibilitychange', revisarDia);
   setInterval(revisarDia, 30000);
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator) actualizarSola();
 }
 arrancar();
+
+/** Al bajar una versión nueva, la app se recarga sola; si hay una ventana abierta, espera a que se cierre. */
+function actualizarSola() {
+  const habia = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js').then((r) => {
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => {}); });
+  }).catch(() => {});
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!habia) return;
+    const espera = setInterval(() => {
+      if (document.querySelector('dialog[open]')) return;
+      clearInterval(espera);
+      location.reload();
+    }, 300);
+  });
+}

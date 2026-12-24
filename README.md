@@ -29,11 +29,11 @@ Es una página estática, sin servidor: HTML, CSS y JavaScript con módulos, sin
 - Un día está completo cuando tiene comidas y calorías quemadas.
 - Un dato que falta se muestra como hueco o "Sin dato", nunca como cero.
 - Los promedios usan solo los días con ese dato. Hoy entra cuando el día está completo.
-- "≈" marca valores aproximados: estimaciones, pesos promedio por unidad y bebidas pasadas de gramos a mililitros.
+- "≈" marca valores aproximados: estimaciones, comidas en airfryer (USDA las midió con otra cocción), pesos promedio por unidad y bebidas pasadas de gramos a mililitros.
 
 ## Biblioteca de alimentos
 
-Calorías de [USDA FoodData Central](https://fdc.nal.usda.gov/), SR Legacy, en el dominio público (CC0 1.0). Cada alimento guarda su número de USDA. Los nombres en español son una traducción propia. Para actualizar o sumar alimentos, ver `herramientas/actualizar-biblioteca.mjs`.
+Calorías de [USDA FoodData Central](https://fdc.nal.usda.gov/), SR Legacy y FNDDS 2021-2023, en el dominio público (CC0 1.0). Cada alimento guarda su número de USDA. Donde falta el valor por 100 g, se calcula desde la porción de la [tabla oficial de calorías](https://www.nal.usda.gov/sites/default/files/page-files/Total%20Kcal.pdf) (`herramientas/porcion.tsv`). Las comidas en airfryer están en `herramientas/airfryer.tsv`, cada una con el alimento de USDA que se tomó. Los nombres en español son una traducción propia. Para actualizar o sumar alimentos, ver `herramientas/actualizar-biblioteca.mjs`.
 
 Cita: U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov.
 
